@@ -1,0 +1,87 @@
+<svg width="1100" height="620" viewBox="0 0 1100 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="620" rx="18" fill="#060913"/>
+  <rect x="1" y="1" width="1098" height="618" rx="17" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="220" height="620" rx="18" fill="#0B1120"/>
+  <line x1="220" y1="0" x2="220" y2="620" stroke="#1E293B"/>
+
+  <rect x="24" y="24" width="32" height="32" rx="8" fill="#6366F1"/>
+  <circle cx="38" cy="38" r="7" stroke="white" stroke-width="2.2"/>
+  <path d="M43 43L48 48" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="68" y="45" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="700">BugLens</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="16" y="88" width="188" height="38" rx="10" fill="#4F46E5"/>
+  <text x="36" y="112" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Dashboard</text>
+  <text x="36" y="156" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Analyze Error</text>
+  <text x="36" y="196" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Code Debugger</text>
+  <text x="36" y="236" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Analysis History</text>
+  <text x="36" y="276" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">About &amp; Docs</text>
+  <text x="36" y="316" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Settings</text>
+
+  <!-- Top Navbar -->
+  <rect x="220" y="0" width="880" height="64" fill="#0B1120"/>
+  <line x1="220" y1="64" x2="1100" y2="64" stroke="#1E293B"/>
+  <text x="252" y="38" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Developer Diagnostics Dashboard</text>
+  <rect x="930" y="16" width="140" height="34" rx="9" fill="#6366F1"/>
+  <text x="955" y="38" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Quick Analyze</text>
+
+  <!-- KPI Cards -->
+  <g transform="translate(252, 90)">
+    <rect x="0" y="0" width="192" height="106" rx="14" fill="#0B1120" stroke="#1E293B"/>
+    <text x="18" y="28" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">TOTAL ANALYSES</text>
+    <text x="18" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="30" font-weight="800">42</text>
+    <text x="18" y="90" fill="#6366F1" font-family="system-ui, sans-serif" font-size="11">Local + AI Engine</text>
+
+    <rect x="210" y="0" width="192" height="106" rx="14" fill="#0B1120" stroke="#1E293B"/>
+    <text x="228" y="28" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">CRITICAL ERRORS</text>
+    <text x="228" y="68" fill="#F43F5E" font-family="system-ui, sans-serif" font-size="30" font-weight="800">18</text>
+    <text x="228" y="90" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Stack crashes</text>
+
+    <rect x="420" y="0" width="192" height="106" rx="14" fill="#0B1120" stroke="#1E293B"/>
+    <text x="438" y="28" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">WARNINGS</text>
+    <text x="438" y="68" fill="#F59E0B" font-family="system-ui, sans-serif" font-size="30" font-weight="800">15</text>
+    <text x="438" y="90" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">API &amp; Import alerts</text>
+
+    <rect x="630" y="0" width="190" height="106" rx="14" fill="#0B1120" stroke="#1E293B"/>
+    <text x="648" y="28" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">INFORMATIONAL</text>
+    <text x="648" y="68" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="30" font-weight="800">9</text>
+    <text x="648" y="90" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Notices &amp; hints</text>
+  </g>
+
+  <!-- Main Workspace Cards -->
+  <g transform="translate(252, 224)">
+    <rect x="0" y="0" width="380" height="356" rx="14" fill="#0B1120" stroke="#1E293B"/>
+    <text x="20" y="34" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Detected Facts vs AI Fix</text>
+    <rect x="20" y="54" width="340" height="84" rx="10" fill="#050811" stroke="#1E293B"/>
+    <text x="34" y="80" fill="#38BDF8" font-family="monospace" font-size="12">File: src/components/ProjectList.tsx</text>
+    <text x="34" y="102" fill="#A5B4FC" font-family="monospace" font-size="12">Line: 24, Col: 18</text>
+    <text x="34" y="124" fill="#FDA4AF" font-family="monospace" font-size="12">Category: Undefined Property Access</text>
+
+    <rect x="20" y="156" width="340" height="176" rx="10" fill="#050811" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="34" y="184" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="12" font-weight="700">CORRECTED SNIPPET</text>
+    <text x="34" y="212" fill="#CBD5E1" font-family="monospace" font-size="12">const items = projects ?? [];</text>
+    <text x="34" y="236" fill="#CBD5E1" font-family="monospace" font-size="12">return items.map((p) =&gt; (</text>
+    <text x="34" y="260" fill="#CBD5E1" font-family="monospace" font-size="12">  &lt;li key={p.id}&gt;{p.name}&lt;/li&gt;</text>
+    <text x="34" y="284" fill="#CBD5E1" font-family="monospace" font-size="12">));</text>
+
+    <rect x="404" y="0" width="416" height="356" rx="14" fill="#0B1120" stroke="#1E293B"/>
+    <text x="424" y="34" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Recent Analysis History</text>
+
+    <rect x="424" y="54" width="376" height="80" rx="10" fill="#11192C" stroke="#1E293B"/>
+    <text x="440" y="80" fill="#F43F5E" font-family="system-ui, sans-serif" font-size="11" font-weight="700">CRITICAL · React</text>
+    <text x="440" y="102" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">TypeError: Cannot read properties of undefined</text>
+    <text x="440" y="120" fill="#94A3B8" font-family="monospace" font-size="11">src/components/ProjectList.tsx:24</text>
+
+    <rect x="424" y="148" width="376" height="80" rx="10" fill="#11192C" stroke="#1E293B"/>
+    <text x="440" y="174" fill="#F43F5E" font-family="system-ui, sans-serif" font-size="11" font-weight="700">CRITICAL · Next.js</text>
+    <text x="440" y="196" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Module not found: @/lib/analytics-client</text>
+    <text x="440" y="214" fill="#94A3B8" font-family="monospace" font-size="11">src/app/dashboard/page.tsx:4</text>
+
+    <rect x="424" y="242" width="376" height="80" rx="10" fill="#11192C" stroke="#1E293B"/>
+    <text x="440" y="268" fill="#F59E0B" font-family="system-ui, sans-serif" font-size="11" font-weight="700">WARNING · Python</text>
+    <text x="440" y="290" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">AttributeError: NoneType has no attribute</text>
+    <text x="440" y="308" fill="#94A3B8" font-family="monospace" font-size="11">src/api/orders.py:47</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg width="1100" height="320" viewBox="0 0 1100 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="320" rx="18" fill="#060913"/>
+  <rect x="1" y="1" width="1098" height="318" rx="17" stroke="#1E293B" stroke-width="2"/>
+
+  <text x="48" y="48" fill="#A5B4FC" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">BUGLENS DIAGNOSTIC PIPELINE</text>
+  <text x="48" y="76" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="22" font-weight="700">End-to-End Log Analysis &amp; Fix Workflow</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(48, 110)">
+    <rect width="215" height="162" rx="14" fill="#0B1120" stroke="#334155"/>
+    <rect x="18" y="18" width="44" height="24" rx="6" fill="#312E81"/>
+    <text x="27" y="34" fill="#A5B4FC" font-family="monospace" font-size="12" font-weight="700">01</text>
+    <text x="18" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Input &amp; Upload</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Paste logs or upload</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">.log / .txt / source files.</text>
+    <text x="18" y="138" fill="#38BDF8" font-family="monospace" font-size="11">Validated &amp; Sanitized</text>
+  </g>
+
+  <path d="M273 191H303" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M297 185L305 191L297 197" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(314, 110)">
+    <rect width="215" height="162" rx="14" fill="#0B1120" stroke="#334155"/>
+    <rect x="18" y="18" width="44" height="24" rx="6" fill="#0C4A6E"/>
+    <text x="27" y="34" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="700">02</text>
+    <text x="18" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Fact Extraction</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Deterministic stack trace</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">file, line &amp; type parser.</text>
+    <text x="18" y="138" fill="#38BDF8" font-family="monospace" font-size="11">Zero Fabricated Lines</text>
+  </g>
+
+  <path d="M539 191H569" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M563 185L571 191L563 197" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(580, 110)">
+    <rect width="215" height="162" rx="14" fill="#0B1120" stroke="#334155"/>
+    <rect x="18" y="18" width="44" height="24" rx="6" fill="#4C1D95"/>
+    <text x="27" y="34" fill="#DDD6FE" font-family="monospace" font-size="12" font-weight="700">03</text>
+    <text x="18" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">AI / Fallback Engine</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Server-side Gemini/OpenAI</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">or Rule-Based Fallback.</text>
+    <text x="18" y="138" fill="#C4B5FD" font-family="monospace" font-size="11">Keys Strictly Server-Side</text>
+  </g>
+
+  <path d="M805 191H835" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M829 185L837 191L829 197" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(846, 110)">
+    <rect width="206" height="162" rx="14" fill="#0B1120" stroke="#10B981" stroke-opacity="0.5"/>
+    <rect x="18" y="18" width="44" height="24" rx="6" fill="#064E3B"/>
+    <text x="27" y="34" fill="#6EE7B7" font-family="monospace" font-size="12" font-weight="700">04</text>
+    <text x="18" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Actionable Report</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Fix steps, diff view,</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">MD/JSON export &amp; history.</text>
+    <text x="18" y="138" fill="#6EE7B7" font-family="monospace" font-size="11">Local Browser History</text>
+  </g>
+</svg>
