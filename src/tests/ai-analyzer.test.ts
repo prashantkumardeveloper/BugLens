@@ -15,7 +15,7 @@ describe('Gemini AI integration & graceful fallback', () => {
     const health = getHealthStatus();
     expect(health.aiConfigured).toBe(true);
     expect(health.activeProvider).toBe('gemini');
-    expect(health.modelLabel).toBe('gemini-3.6-flash');
+    expect(health.modelLabel).toBe('gemini-3.5-flash-lite');
     expect(JSON.stringify(health)).not.toContain('test-gemini-secret-value');
   });
 
@@ -64,14 +64,14 @@ describe('Gemini AI integration & graceful fallback', () => {
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
     const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
-    expect(url).toContain('generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent');
+    expect(url).toContain('generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent');
     expect(url).not.toContain('test-gemini-secret-value');
     expect((init.headers as Record<string, string>)['x-goog-api-key']).toBe(
       'test-gemini-secret-value',
     );
 
     expect(result.source).toBe('ai');
-    expect(result.providerLabel).toBe('Google Gemini (gemini-3.6-flash)');
+    expect(result.providerLabel).toBe('Google Gemini (gemini-3.5-flash-lite)');
     expect(result.likelyFileName).toBe('src/components/ProjectList.tsx');
     expect(result.likelyLineNumber).toBe(24);
   });
