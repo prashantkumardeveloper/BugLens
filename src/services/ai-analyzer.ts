@@ -80,21 +80,38 @@ async function callGeminiJson(
   apiKey: string,
   model: string,
 ): Promise<Record<string, unknown>> {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const response = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    signal: AbortSignal.timeout(20_000),
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.2,
-        responseMimeType: 'application/json',
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  let response: Response;
+  try {
+    response = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': apiKey,
       },
-    }),
-  });
+      signal: AbortSignal.timeout(20_000),
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.2,
+          responseMimeType: 'application/json',
+        },
+      }),
+    });
+  } catch (err) {
+    if (err instanceof Error && (err.name === 'TimeoutError' || err.name === 'AbortError')) {
+      throw new Error('Gemini API request timed out after 20s');
+    }
+    throw new Error('Unable to reach Gemini API');
+  }
 
   if (!response.ok) {
+    if (response.status === 429) {
+      throw new Error('Gemini API rate limit or quota exceeded (429)');
+    }
+    if (response.status === 401 || response.status === 403) {
+      throw new Error(`Gemini API authentication failed (${response.status})`);
+    }
     throw new Error(`Gemini API responded with status ${response.status}`);
   }
 
