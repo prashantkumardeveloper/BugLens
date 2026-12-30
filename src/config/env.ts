@@ -44,7 +44,7 @@ export function resolveActiveProvider(config: ServerEnvConfig = getServerEnvConf
   if (config.aiProvider === 'gemini' && config.geminiApiKey) {
     return {
       provider: 'gemini',
-      model: config.aiModel ?? 'gemini-2.5-flash',
+      model: config.aiModel ?? 'gemini-3.6-flash',
     };
   }
   if (config.aiProvider === 'openai' && config.openaiApiKey) {
@@ -57,7 +57,7 @@ export function resolveActiveProvider(config: ServerEnvConfig = getServerEnvConf
     if (config.geminiApiKey) {
       return {
         provider: 'gemini',
-        model: config.aiModel ?? 'gemini-2.5-flash',
+        model: config.aiModel ?? 'gemini-3.6-flash',
       };
     }
     if (config.openaiApiKey) {
