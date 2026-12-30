@@ -10,9 +10,18 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vitest](https://img.shields.io/badge/Vitest-Tested-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
+[![Deployed on Vercel](https://img.shields.io/badge/Vercel-Live_Production-000000?style=for-the-badge&logo=vercel)](https://buglens-seven.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-indigo?style=for-the-badge)](./LICENSE)
 
 </div>
+
+---
+
+## Live Demo
+
+**Live Website:** [https://buglens-seven.vercel.app](https://buglens-seven.vercel.app)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20BugLens-000000?style=for-the-badge&logo=vercel)](https://buglens-seven.vercel.app)
 
 ---
 
